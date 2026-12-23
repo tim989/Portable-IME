@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: microsoft/setup-msbuild@v2
-      - run: msbuild PortableIME.csproj /p:Configuration=Release /p:Platform=x86
+      - run: msbuild PortableIME.csproj /p:Configuration=Release /p:Platform=AnyCPU
       - uses: actions/upload-artifact@v4
         with:
           name: PortableIME
